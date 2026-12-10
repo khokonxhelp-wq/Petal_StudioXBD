@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "name": "River Documentary — Editable Sample",
+    "schemaVersion": 6,
+    "devicePreset": "youtube-16:9",
+    "ratio": "landscape",
+    "watermark": false,
+    "notes": "Illustrative narration timings. Replace with timings aligned to the actual uploaded voiceover."
+  },
+  "audio": {
+    "volume": 1,
+    "fadeIn": 0.25,
+    "fadeOut": 0.5
+  },
+  "transcript": [
+    {
+      "start": 0,
+      "end": 3.4,
+      "text": "A river shapes the land and the lives beside it."
+    },
+    {
+      "start": 3.6,
+      "end": 7.1,
+      "text": "Over time, water carries soil and builds new land."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_establishing_01",
+      "duration": 3.5,
+      "template": {
+        "id": "documentary-nature",
+        "use": "both"
+      },
+      "transition": "dissolve",
+      "transitionDuration": 0.7,
+      "camera": "push",
+      "cameraPath": [
+        { "time": 0, "x": 0.015, "y": 0, "zoom": 1, "rot": 0 },
+        { "time": 3.5, "x": -0.01, "y": -0.01, "zoom": 1.09, "rot": 0 }
+      ],
+      "postEffects": [
+        { "type": "contrast", "value": 106 },
+        { "type": "saturate", "value": 94 }
+      ],
+      "layers": [
+        {
+          "id": "caption_river_01",
+          "type": "text",
+          "text": "A river shapes the land and the lives beside it.",
+          "x": 0.5,
+          "y": 0.84,
+          "size": 25,
+          "color": "#ffffff",
+          "weight": 700,
+          "align": "center",
+          "shadow": true,
+          "shadowColor": "#000000aa",
+          "shadowBlur": 12,
+          "boxOn": true,
+          "box": "#081923cc",
+          "boxA": 0.65,
+          "entry": "rise",
+          "inDuration": 0.45,
+          "start": 0.1,
+          "end": 3.35,
+          "audioSync": true,
+          "syncToCue": { "index": 0, "offset": 0 }
+        },
+        {
+          "id": "marker_river_01",
+          "type": "shape",
+          "kind": "circle",
+          "x": 0.72,
+          "y": 0.43,
+          "w": 0.07,
+          "h": 0.07,
+          "color": "#f4d17a",
+          "opacity": 0.95,
+          "entry": "pop",
+          "inDuration": 0.35,
+          "start": 0.65,
+          "end": 3.2,
+          "keyframes": [
+            { "time": 0, "scale": 0.4, "opacity": 0 },
+            { "time": 0.45, "scale": 1, "opacity": 1 }
+          ]
+        },
+        {
+          "id": "callout_river_01",
+          "type": "overlay",
+          "overlayType": "callout",
+          "overlayOpacity": 1,
+          "overlayColor": "#ffffff",
+          "overlayX": 0.62,
+          "overlayY": 0.34,
+          "overlayStart": 0.8,
+          "overlayEnd": 3.0,
+          "overlayFadeIn": 0.2,
+          "overlayFadeOut": 0.25,
+          "overlay": {
+            "text": "River channel",
+            "targetX": 0.72,
+            "targetY": 0.43,
+            "accent": "#f4d17a",
+            "panel": "#102331dd",
+            "size": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_deposition_02",
+      "duration": 3.8,
+      "template": {
+        "id": "documentary-archive",
+        "use": "overlay"
+      },
+      "background": {
+        "type": "gradient",
+        "c1": "#0a2634",
+        "c2": "#245c68",
+        "angle": 130,
+        "decorations": [
+          { "type": "glow", "x": 0.78, "y": 0.24, "size": 0.55, "color": "#b5e3d8", "opacity": 0.18 },
+          { "type": "particles", "x": 0.5, "y": 0.58, "size": 0.8, "count": 18, "color": "#ffffff", "opacity": 0.12 }
+        ]
+      },
+      "transition": "fade",
+      "transitionDuration": 0.55,
+      "camera": "panLeft",
+      "cameraPath": [
+        { "time": 0, "x": 0.025, "y": 0, "zoom": 1.02, "rot": 0 },
+        { "time": 3.8, "x": -0.025, "y": 0, "zoom": 1.08, "rot": 0 }
+      ],
+      "postEffects": [
+        { "type": "contrast", "value": 110 },
+        { "type": "saturate", "value": 90 }
+      ],
+      "layers": [
+        {
+          "id": "caption_deposition_02",
+          "type": "text",
+          "text": "Over time, water carries soil and builds new land.",
+          "x": 0.5,
+          "y": 0.84,
+          "size": 25,
+          "color": "#ffffff",
+          "weight": 700,
+          "align": "center",
+          "shadow": true,
+          "shadowColor": "#000000aa",
+          "shadowBlur": 12,
+          "boxOn": true,
+          "box": "#081923cc",
+          "boxA": 0.65,
+          "entry": "rise",
+          "inDuration": 0.45,
+          "start": 0.1,
+          "end": 3.7,
+          "audioSync": true,
+          "syncToCue": { "index": 1, "offset": 0 }
+        },
+        {
+          "id": "sediment_arrow_02",
+          "type": "shape",
+          "kind": "arrow",
+          "x": 0.48,
+          "y": 0.46,
+          "w": 0.32,
+          "h": 0.13,
+          "color": "#f4d17a",
+          "opacity": 0.9,
+          "rot": 8,
+          "entry": "slide",
+          "inDuration": 0.65,
+          "start": 0.55,
+          "end": 3.3,
+          "keyframes": [
+            { "time": 0, "x": 0.37, "opacity": 0.2 },
+            { "time": 1.1, "x": 0.55, "opacity": 1 }
+          ]
+        },
+        {
+          "id": "grain_extra_02",
+          "type": "overlay",
+          "overlayType": "grain",
+          "overlayOpacity": 0.08,
+          "overlayColor": "#ffffff",
+          "overlayStart": 0,
+          "overlayEnd": 3.8,
+          "overlayFadeIn": 0.2,
+          "overlayFadeOut": 0.3,
+          "overlay": {
+            "count": 380
+          }
+        }
+      ]
+    }
+  ]
+}
